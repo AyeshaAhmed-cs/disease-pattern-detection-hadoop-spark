@@ -1,0 +1,31 @@
+config,test,seconds
+local-1-core,A1 group-by disease (CSV),1.157
+local-1-core,A2 group-by disease (Parquet),3.399
+local-1-core,B1 join + aggregate (CSV),1.156
+local-1-core,B2 join + aggregate (Parquet),2.384
+local-1-core,C1 filter year=2020 (Parquet, partition pruning),1.188
+local-1-core,C2 filter on non-partition column (Parquet),1.952
+local-2-cores,A1 group-by disease (CSV),1.259
+local-2-cores,A2 group-by disease (Parquet),2.775
+local-2-cores,B1 join + aggregate (CSV),1.066
+local-2-cores,B2 join + aggregate (Parquet),1.796
+local-2-cores,C1 filter year=2020 (Parquet, partition pruning),0.944
+local-2-cores,C2 filter on non-partition column (Parquet),1.570
+local-4-cores,A1 group-by disease (CSV),1.299
+local-4-cores,A2 group-by disease (Parquet),2.374
+local-4-cores,B1 join + aggregate (CSV),1.252
+local-4-cores,B2 join + aggregate (Parquet),1.632
+local-4-cores,C1 filter year=2020 (Parquet, partition pruning),0.801
+local-4-cores,C2 filter on non-partition column (Parquet),1.336
+yarn-1-executor,A1 group-by disease (CSV),1.563
+yarn-1-executor,A2 group-by disease (Parquet),3.593
+yarn-1-executor,B1 join + aggregate (CSV),1.448
+yarn-1-executor,B2 join + aggregate (Parquet),2.569
+yarn-1-executor,C1 filter year=2020 (Parquet, partition pruning),1.479
+yarn-1-executor,C2 filter on non-partition column (Parquet),2.310
+yarn-2-executors,A1 group-by disease (CSV),1.498
+yarn-2-executors,A2 group-by disease (Parquet),5.866
+yarn-2-executors,B1 join + aggregate (CSV),1.694
+yarn-2-executors,B2 join + aggregate (Parquet),3.124
+yarn-2-executors,C1 filter year=2020 (Parquet, partition pruning),1.736
+yarn-2-executors,C2 filter on non-partition column (Parquet),2.704
